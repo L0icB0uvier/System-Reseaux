@@ -1,0 +1,21 @@
+total 296
+-rwxr-xr-x 1 bouviloi ima-nogroup 38096 févr.  5 09:49 commande
+-rw-r--r-- 1 bouviloi ima-nogroup   577 févr.  7  2021 commande.c
+-rwxr-xr-x 1 bouviloi ima-nogroup 38104 févr.  5 09:49 commande_sans_fils
+-rw-r--r-- 1 bouviloi ima-nogroup   259 févr.  5 09:49 commande_sans_fils.c
+-rw-r--r-- 1 bouviloi ima-nogroup 20260 févr.  5 09:49 csapp.c
+-rw-r--r-- 1 bouviloi ima-nogroup  6110 févr.  5 09:49 csapp.h
+-rwxr-xr-x 1 bouviloi ima-nogroup 38072 févr.  5 09:49 lambda
+-rw-r--r-- 1 bouviloi ima-nogroup   253 févr.  4  2024 lambda.c
+-rwxr-xr-x 1 bouviloi ima-nogroup 38080 févr.  5 09:49 lambda-dup2
+-rw-r--r-- 1 bouviloi ima-nogroup   276 févr.  4  2024 lambda-dup2.c
+-rwxr-xr-x 1 bouviloi ima-nogroup 38080 févr.  5 09:49 lambda-fils
+-rw-r--r-- 1 bouviloi ima-nogroup   289 févr.  4  2024 lambda-fils.c
+-rw-r--r-- 1 bouviloi ima-nogroup   615 févr.  5 09:43 makefile
+-rw-r--r-- 1 bouviloi ima-nogroup  1152 févr.  7  2021 mycopy2.c
+-rw-r--r-- 1 bouviloi ima-nogroup   985 févr.  8  2021 mycopy.c
+-rw-r--r-- 1 bouviloi ima-nogroup   676 févr.  4  2024 pipe_empty_hello.c
+-rw-r--r-- 1 bouviloi ima-nogroup     0 févr.  5 09:49 toto
+-rw-r--r-- 1 bouviloi ima-nogroup   216 févr.  4  2024 toto_titi.c
+-rw-r--r-- 1 bouviloi ima-nogroup  1241 févr.  7  2021 tube_simple_2w.c
+-rw-r--r-- 1 bouviloi ima-nogroup   677 févr.  7  2021 tube_simple.c
