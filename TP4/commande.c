@@ -9,7 +9,7 @@
 
 int main(void) {
     char *argv[MAX];
-    int fd1 = Open("toto", O_CREAT | O_WRONLY, 0644);
+    int fd1 = Open("toto.txt", O_CREAT | O_WRONLY, 0644);
     dup2(fd1, 1);
     pid_t pid = Fork();
     switch (pid) {

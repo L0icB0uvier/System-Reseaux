@@ -1,4 +1,4 @@
-.PHONY: all, clean
+.PHONY: clean
 
 # Disable implicit rules
 .SUFFIXES:
@@ -16,7 +16,7 @@ INCLUDE = csapp.h
 OBJS = csapp.o
 INCLDIR = -I.
 
-PROGS = tube commande_sans_fils commande lambda-dup2 lambda-fils lambda mycopy mycopy2 pipe_empty_hello toto_titi tube_simple_2w tube_simple
+PROGS = commande_sans_fils commande lambda-dup2 lambda-fils lambda mycopy mycopy2 pipe_empty_hello toto_titi tube_simple_2w tube_simple tube_fils tube my_cmd fileinfo cmd_cat_nl
 
 all: $(PROGS)
 
@@ -27,4 +27,4 @@ all: $(PROGS)
 	$(CC) -o $@ $(LDFLAGS) $^ $(LIBS)
 
 clean:
-	rm -f $(PROGS) *.o
+	@rm -f $(PROGS) *.o

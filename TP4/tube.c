@@ -36,7 +36,7 @@ int main(int argc, char const *argv[])
         fprintf(stderr, "EOF détecté.\n");
     }
 
-    else{   // Files
+    else{   // Fils
         Close(fd[1]);
         while ((n = read(fd[0], buffer, BUFFSIZE)) > 0)
         {
