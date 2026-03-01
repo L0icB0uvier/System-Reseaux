@@ -16,7 +16,7 @@ INCLUDE = csapp.h
 OBJS = csapp.o
 INCLDIR = -I.
 
-PROGS = signal1 sigusr2 test_synchro waitpid_avec_1_fils waitpid_avec_2_fils waitpid0
+PROGS = signal1 sigusr2 test_synchro waitpid_avec_1_fils waitpid_avec_2_fils waitpid0 alarm mask
 
 all: $(PROGS)
 
